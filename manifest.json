@@ -1,0 +1,9 @@
+{
+  "name": "Imposter \u2014 Who\u2019s Faking?",
+  "short_name": "Imposter",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#131019",
+  "theme_color": "#131019"
+}
